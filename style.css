@@ -1,0 +1,608 @@
+body {
+    margin: 0;
+    font-family: 'Montserrat', Arial, sans-serif;
+    background: #fff;
+    color: #222;
+}
+
+header {
+    width: 100%;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: linear-gradient(135deg, #EA91BF, #EACA91);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    padding: 0 24px;
+    height: 56px;
+}
+
+.logo {
+    width: 130px;   /* при необходимости поменяйте размер */
+        height: auto;
+}
+
+.logo-svg {
+    width: 100px;   /* при необходимости поменяйте размер */
+    height: auto;
+  }
+.logo-svg:hover {
+  transform: scale(1.02);
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 16px;
+    font-size: 17px;
+    font-weight: 500;
+    transition: opacity 0.2s;
+}
+
+nav a:hover {
+    opacity: 0.7;
+}
+
+.profile-icon {
+    
+    border-radius: 50%;
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero img {
+    width: 100%;
+    height: 869px;
+    object-fit: cover;
+    display: block;
+}
+.reviews-section1 {
+    margin-top: 0px;
+    background: #fff0fa;
+    
+    border-top: 10px solid #e26db3;
+}
+main {
+    padding: 40px 0 0 0;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 2.2rem;
+    font-weight: 500;
+    margin-bottom: 36px;
+    letter-spacing: 1px;
+}
+
+.services {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.service-card {
+    background: #fff;
+    border-radius: 24px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+    padding: 24px 20px 32px 20px;
+    width: 400px;
+    height: 400px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: box-shadow 0.2s;
+}
+
+.service-card:hover {
+    box-shadow: 0 8px 32px rgba(247,182,210,0.18);
+}
+
+.service-card img {
+    width: 350px;
+    height: 225px;
+    object-fit: cover;
+    border-radius: 18px;
+    margin-bottom: 18px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+}
+
+.service-card h3 {
+    font-size: 25px;
+    margin: 0 0 10px 0;
+    font-weight: 500;
+}
+
+.service-card p {
+    font-size: 18px;
+    color: #444;
+    margin: 0 0 18px 0;
+}
+
+.price {
+    background: #e7a2c6;
+    color: #fff;
+    border-radius: 16px;
+    padding: 8px 50px;
+    font-size: 1rem;
+    font-weight: 600;
+    margin-top: auto;
+    box-shadow: 0 2px 8px rgba(231,162,198,0.12);
+}
+
+.gallery-section1 {
+    padding: 85px 0 0 0;
+    text-align: center;
+}
+.gallery-title1 {
+    font-size: 42px;
+    font-weight: 500;
+    margin-bottom: 100px;
+}
+.gallery-list1 {
+    display: flex;
+    justify-content: center;
+    gap: 200px;
+    flex-wrap: wrap;
+}
+.gallery-list1 img {
+    width: 230.03;
+    height: 500px;
+    object-fit: cover;
+    border-radius: 8px;
+    
+    
+    transition: transform 0.2s;
+}
+.gallery-list1 img:hover {
+    transform: scale(1.04);
+}
+
+/* Блок преимуществ */
+.advantages-section {
+    margin-top: 180px;
+    background: linear-gradient(135deg, #EA91BF, #EACA91);
+    color: #fff;
+    padding: 36px 0 150px 0;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+}
+.advantages-section h2 {
+    font-size: 42px;
+    font-weight: 600;
+    margin-bottom: 50px;
+    
+}
+.advantages-list {
+    display: flex;
+    justify-content: center;
+    gap: 220px;
+    flex-wrap: wrap;
+}
+.advantage-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 220px;
+}
+.circle-num {
+    width: 180px;
+    height: 180px;
+    background: #fff;
+    color: #e26db3;
+    border-radius: 50%;
+    font-size: 60px;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+}
+.advantage-text {
+    color: #fff;
+    font-size: 18px;
+    margin-top: 0;
+    line-height: 1.3;
+}
+
+/* Фотогалерея */
+.gallery-section {
+    padding: 48px 0 0 0;
+    text-align: center;
+    margin-bottom: 130px;
+    margin-top: 70px;
+}
+.gallery-title {
+    font-size: 42px;
+    font-weight: 500;
+    margin-bottom: 87px;
+}
+.gallery-list {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+.gallery-list img {
+    width: 550px;
+    height: 370px;
+    object-fit: cover;
+    border-radius: 8px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.10);
+    background: #eee;
+    transition: transform 0.2s;
+}
+.gallery-list img:hover {
+    transform: scale(1.04);
+}
+
+
+
+
+
+
+
+/* Блок отзывов */
+.reviews-section {
+    margin-top: 38px;
+    margin-bottom: 38px;
+    background: #fff0fa;
+    padding: 32px 0 48px 0;
+    border-top: 4px solid ;
+}
+.reviews-title {
+    text-align: center;
+    font-size: 42px;
+    font-weight: 500;
+    margin-bottom: 80px;
+}
+.reviews-list {
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+    flex-wrap: wrap;
+}
+.review-card {
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.07);
+    padding: 24px 22px 18px 22px;
+    width: 640px;
+    min-height: 400px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+.review-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+}
+.review-icon {
+    margin-right: 10px;
+    display: flex;
+    align-items: center;
+}
+.review-user {
+    font-weight: 600;
+    color: #222;
+    font-size: 1.05rem;
+}
+.review-text {
+    color: #444;
+    font-size: 24px;
+    line-height: 1.5;
+}
+
+
+
+
+
+
+
+/* Адаптивность */
+@media (max-width: 900px) {
+    .advantages-list, .gallery-list, .reviews-list {
+        flex-direction: column;
+        align-items: center;
+        gap: 24px;
+    }
+    .advantage-item {
+        width: 100%;
+    }
+    .gallery-list img {
+        width: 90vw;
+        max-width: 320px;
+        height: 120px;
+    }
+    .review-card {
+        width: 90vw;
+        max-width: 340px;
+    }
+}
+
+@media (max-width: 900px) {
+    .services {
+        flex-direction: column;
+        align-items: center;
+        gap: 28px;
+    }
+    .hero img {
+        height: 200px;
+    }
+}
+
+@media (max-width: 900px) {
+    .navbar {
+        flex-direction: column;
+        height: auto;
+        padding: 10px 0;
+        gap: 10px;
+    }
+    nav {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 8px;
+    }
+    nav a {
+        margin: 0 0 8px 0;
+        font-size: 1rem;
+    }
+    .services,
+    .advantages-list,
+    .gallery-list,
+    .reviews-list {
+        flex-direction: column;
+        align-items: center;
+        gap: 24px;
+    }
+    .service-card,
+    .advantage-item,
+    .review-card {
+        width: 90vw;
+        max-width: 340px;
+    }
+    .gallery-list img {
+        width: 90vw;
+        max-width: 320px;
+        height: 120px;
+    }
+    .hero img {
+        height: 200px;
+    }
+}
+
+/* --- Адаптивность для мобильных устройств --- */
+@media (max-width: 600px) {
+    .navbar {
+        flex-direction: column;
+        height: auto;
+        padding: 8px 0;
+        gap: 6px;
+    }
+    .logo {
+        font-size: 1.2rem;
+    }
+    nav a {
+        font-size: 0.95rem;
+        margin: 0 0 6px 0;
+    }
+    .hero img {
+        height: 120px;
+    }
+    main {
+        padding: 20px 0 0 0;
+    }
+    .section-title,
+    .advantages-section h2,
+    .gallery-title,
+    .reviews-title {
+        font-size: 1.2rem;
+        margin-bottom: 18px;
+    }
+    .service-card {
+        padding: 16px 8px 20px 8px;
+    }
+    .service-card img {
+        width: 90vw;
+        max-width: 220px;
+        height: 90px;
+    }
+    .advantages-section {
+        padding: 18px 0 30px 0;
+    }
+    .circle-num {
+        width: 60px;
+        height: 60px;
+        font-size: 1.5rem;
+    }
+    .advantage-item {
+        width: 100%;
+    }
+    .gallery-list {
+        flex-direction: row;
+        overflow-x: auto;
+        gap: 12px;
+        padding-bottom: 10px;
+    }
+    .gallery-list img {
+        width: 70vw;
+        max-width: 180px;
+        height: 80px;
+    }
+    .review-card {
+        padding: 12px 6px 12px 6px;
+        min-height: 120px;
+    }
+    footer {
+        font-size: 0.95rem;
+        padding: 10px 0;
+    }
+    footer h3 {
+        font-size: 1rem;
+    }
+}
+
+/* --- Для очень маленьких экранов --- */
+@media (max-width: 400px) {
+    .service-card,
+    .review-card {
+        max-width: 98vw;
+    }
+    .gallery-list img {
+        width: 90vw;
+        max-width: 120px;
+        height: 60px;
+    }
+}
+
+/* Попап – универсальный */
+.popup-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.75);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    backdrop-filter: blur(4px);
+}
+
+.popup-container {
+    background: #fff;
+    max-width: 1000px;
+    width: 90%;
+    border-radius: 32px;
+    position: relative;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+    overflow: hidden;
+    animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: scale(0.95); }
+    to { opacity: 1; transform: scale(1); }
+}
+
+.popup-close {
+    position: absolute;
+    top: 16px;
+    right: 20px;
+    background: none;
+    border: none;
+    font-size: 32px;
+    cursor: pointer;
+    color: #888;
+    z-index: 10;
+    transition: color 0.2s;
+}
+.popup-close:hover {
+    color: #e26db3;
+}
+
+.popup-content {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.popup-image {
+    flex: 1;
+    min-width: 240px;
+    background: #f9eef3;
+}
+.popup-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    border-radius: 32px 0 0 32px;
+}
+
+.popup-form {
+    flex: 1.2;
+    padding: 32px 36px;
+    background: #fff;
+}
+
+.popup-form h2 {
+    font-size: 28px;
+    font-weight: 600;
+    color: #222;
+    margin: 0 0 16px 0;
+}
+
+.popup-description {
+    font-size: 15px;
+    line-height: 1.5;
+    color: #444;
+    margin-bottom: 20px;
+}
+
+.popup-divider {
+    margin: 20px 0;
+    border: none;
+    height: 1px;
+    background: linear-gradient(90deg, #e26db3, #ffd4e4);
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+.form-group input {
+    width: 100%;
+    padding: 14px 16px;
+    border: 1px solid #e0c0cf;
+    border-radius: 40px;
+    font-size: 16px;
+    font-family: 'Montserrat', sans-serif;
+    transition: 0.2s;
+    box-sizing: border-box;
+}
+.form-group input:focus {
+    outline: none;
+    border-color: #e26db3;
+    box-shadow: 0 0 0 3px rgba(226, 109, 179, 0.2);
+}
+
+.submit-btn {
+    background: #e26db3;
+    color: white;
+    border: none;
+    padding: 14px 28px;
+    font-size: 18px;
+    font-weight: 600;
+    border-radius: 40px;
+    cursor: pointer;
+    width: 100%;
+    transition: background 0.2s;
+    font-family: 'Montserrat', sans-serif;
+}
+.submit-btn:hover {
+    background: #d1559c;
+}
+
+@media (max-width: 700px) {
+    .popup-content {
+        flex-direction: column;
+    }
+    .popup-image img {
+        border-radius: 32px 32px 0 0;
+        max-height: 220px;
+    }
+    .popup-form {
+        padding: 24px 20px;
+    }
+    .popup-form h2 {
+        font-size: 24px;
+    }
+}
